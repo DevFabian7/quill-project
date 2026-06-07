@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create journal</title>
+  </head>
+  <body>
+    <h1>Create journal</h1>
+
+    <form action="/api/v1/journal" method="post">
+      <label for="Main-title"> journal Title </label>
+      <input
+        type="text"
+        name="Title"
+        id="Main-title"
+        placeholder="Enter Title"
+        required
+      />
+
+      <br />
+      <label for="Journal-category"> Journal-category</label>
+      <select name="category" id=" Jounal-category" required>
+        <option value="idea">idea</option>
+        <option value="note">value</option>
+        <option value="goal">goal</option>
+        <option value="habit">habit</option>
+        <option value="memory">memory</option>
+        <option value="mood">mood</option>
+        <option value="event">event</option>
+        <option value="task">task</option>
+      </select>
+
+      <br />
+
+      <label for="Journal-Entry">journal Entry</label>
+      <br />
+      <textarea name="Entry" id="Journal-Entry" rows="5" cols="30"></textarea>
+      <br />
+      <button type="submit">Submit</button>
+      <input type="radio" />
+    </form>
+  </body>
+</html>
